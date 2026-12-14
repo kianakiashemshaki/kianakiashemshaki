@@ -7,7 +7,7 @@
 [![Email](https://img.shields.io/badge/Email-kkiana@bgsu.edu-0078D4?style=for-the-badge&logo=microsoft-outlook&logoColor=white)](mailto:kkiana@bgsu.edu)
 
 # Education📚
-- MS in Computer Science 
+- MS in Computer Science
 - BS in Computer Engineering  
 
 ## Tech Stack 💡
